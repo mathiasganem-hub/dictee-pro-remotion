@@ -1,0 +1,21 @@
+{
+  "name": "dictee-pro-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render DicteeProTeaser out/teaser.mp4",
+    "render": "remotion render DicteeProTeaser out/teaser.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.434",
+    "@remotion/media-utils": "^4.0.434",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.434"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "^5.5.3"
+  }
+}
